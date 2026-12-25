@@ -20,6 +20,7 @@ Halaman **Follow-up**: siapa saja yang perlu Anda tangani sendiri.
 
 ```
 sapa-outreach/
+├── buka-dashboard.cmd  klik dua kali untuk membuka dasbor
 ├── docs/
 │   ├── desain/        keputusan dan perilaku fitur
 │   └── rencana/       langkah pengerjaan fitur
@@ -43,6 +44,8 @@ python -m venv .venv
 .venv\Scripts\python -m pip install -e .
 .venv\Scripts\sellbird dashboard
 ```
+
+Setelah terpasang, cukup klik dua kali `buka-dashboard.cmd` untuk membukanya lagi.
 
 Buka link yang muncul, lalu pilih **Outbound → Follow-up**. Link itu berisi kunci masuk, jadi jangan dibagikan.
 
