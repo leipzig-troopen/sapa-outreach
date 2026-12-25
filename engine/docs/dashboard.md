@@ -14,11 +14,6 @@ sellbird dashboard     # prints the link to open, e.g. http://127.0.0.1:5555/#to
 
 Plain HTML, CSS and JavaScript served from `sellbird/web/`. No build step, no framework, no bundler — edit `app.css` and reload. Fonts are vendored, so it renders correctly with the network off.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="screenshots/today-dark.png">
-  <img alt="The Today page: one sentence on what Claude did in the last day, four headline figures with trends, the setup steps left, and what needs you" src="screenshots/today-light.png">
-</picture>
-
 There is no sidebar. A dock floats at the bottom with six places, and Set up at its end. A count on a place means something is waiting there. The layout reads the size of its own frame, not the window, so it works the same in a browser, on a phone, and inside the 320 to 420 pixel side panel of an agent app such as Claude desktop or Codex. Today, Outbound, Calendar and Numbers each open with one sentence on where things stand.
 
 - **Today**: what your agent did since yesterday, then four headline figures with 14-day trends (each opens a chart and the list behind it), what is left to set up, and what needs you, most important first. **What Claude did here** opens the agent's log.
@@ -38,11 +33,6 @@ Under **Set up** there are also: **Email records** (MX, SPF, DKIM and DMARC on e
 **Social**, under Outbound, lists the playbooks your agent writes posts from, with a switch for each, and the posts it drafted: waiting for you, approved and not yet posted, and recent. Sellbird posts nothing itself. See [social playbooks](social.md).
 
 Addresses work as links: `#outbox`, `#signals`, `#calendar` and so on open that screen.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="screenshots/numbers-dark.png">
-  <img alt="The Numbers page: 9 replies from 57 emails in the last 30 days, with people found, emails sent, replies and meetings over time" src="screenshots/numbers-light.png">
-</picture>
 
 Colour is kept for meaning. The surface is neutral and a single accent, Pale Harbor, marks what you can act on and where you are. Status (waiting on you, done, failed, running) uses the same small set of tones on every screen. Figures are tabular, so columns line up and a changing number does not shift the layout. The logo is the real signature file, `sellbird/web/sellbird-signature.svg`, drawn as a mask so it takes the text colour.
 

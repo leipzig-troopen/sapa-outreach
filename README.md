@@ -16,6 +16,25 @@ Halaman **Follow-up**: siapa saja yang perlu Anda tangani sendiri.
 - **Tidak dijawab:** yang tetap sepi 3 hari setelah semua email otomatis terkirim, maksimal 10 per hari.
 - Mengambil alih satu orang menghentikan email otomatis ke orang itu dan rekan di instansi yang sama.
 
+## Struktur
+
+```
+sapa-outreach/
+├── docs/
+│   ├── desain/        keputusan dan perilaku fitur
+│   └── rencana/       langkah pengerjaan fitur
+└── engine/            Sellbird yang sudah dimodifikasi
+    ├── sellbird/      kode program
+    │   ├── agents/    pencari, penulis, pengirim, penjawab
+    │   ├── web/       tampilan dasbor
+    │   └── follow_up.py
+    ├── prompts/       instruksi untuk AI
+    ├── skills/        panduan penjualan yang bisa diedit
+    ├── tests/         tes otomatis
+    ├── docs/          dokumentasi asli Sellbird
+    └── sellbird.yaml  pengaturan
+```
+
 ## Menjalankan (Windows, Python 3.11+)
 
 ```powershell

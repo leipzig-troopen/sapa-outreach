@@ -324,7 +324,7 @@ sellbird dashboard
 ### Changed
 
 - **Contributor License Agreement.** Outside contributors now sign the
-  [Sellbird CLA](CLA.md) once, by commenting on their first pull request. They
+  Sellbird CLA once, by commenting on their first pull request. They
   keep their copyright and give Sellbird a license to use the contribution in
   any version of Sellbird, hosted included. A bot checks every pull request.
   The DCO sign-off stays.

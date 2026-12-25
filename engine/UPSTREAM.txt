@@ -1,3 +1,0 @@
-Upstream: https://github.com/ethanplusai/sellbird
-Commit: b9787e43dd06f75fb000b42aab8cd611fd93abb4
-License: AGPL-3.0-only (see LICENSE and NOTICE)

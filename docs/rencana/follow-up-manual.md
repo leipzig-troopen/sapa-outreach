@@ -1,6 +1,6 @@
 # Follow-up Manual Implementation Plan
 
-**Goal:** Halaman Follow-up di dasbor Sellbird. **Spec:** `../specs/2026-12-25-follow-up-manual-design.md`
+**Goal:** Halaman Follow-up di dasbor Sellbird. **Spec:** `../desain/follow-up-manual.md`
 **Eksekusi:** langsung di sesi ini, test-first. Commit menunggu permintaan pengguna.
 
 - [x] `engine/sellbird/follow_up.py`: `listing(state, settings, now)`, `act(state, prospect_id, action, days, note)`; tabel `follow_ups` (migrasi v24)
